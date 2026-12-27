@@ -38,8 +38,6 @@ Insurance_Charges_Predictor/
 ├── insurance_model.ipynb
 ├── requirements.txt
 ├── README.md
-├── setup.bat
-└── run_app.bat
 ```
 
 ## ⚙️ Installation & Setup
